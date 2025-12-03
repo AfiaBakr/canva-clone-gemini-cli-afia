@@ -1,0 +1,87 @@
+body {
+    font-family: sans-serif;
+    color: white;
+    background-image:linear-gradient(to bottom, #822dfd 15%,#5a32fa 25%, #45bece 60%);
+    margin: 0;
+    text-align: center;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 50px 0px;
+    
+}
+
+.logo {
+    font-size: 36px;
+    font-weight: bold;
+    font-family: "Brush Script MT", cursive;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.auth-buttons button {
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.signup {
+    background-color: #9d4bfe;
+    color: white;
+}
+
+.login {
+    background-color: white;
+    color: black;
+}
+
+main {
+    padding: 0px 20px 40px;
+}
+
+main h1 {
+    font-family:Canva Sans, Noto Sans Variable, Noto Sans, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif;;
+    font-size: 130px;
+    font-weight: normal;
+    margin-bottom: 30px;
+   margin-top: 0;
+    color: white
+}
+
+main p {
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.action-buttons button {
+    border: none;
+    padding: 15px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 0 10px;
+}
+
+.start-designing {
+    background-color: white;
+    color: black;
+    margin-bottom: 40px;
+}
+
+.explore-launches {
+    background-color: #255c67;
+    color: white;
+    margin-bottom: 40px;
+}
